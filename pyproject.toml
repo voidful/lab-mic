@@ -27,13 +27,12 @@ classifiers = [
 # List all necessary runtime dependencies
 dependencies = [
     "numpy",
-    "scipy",
-    "ffmpeg-python", # For interacting with ffmpeg
-    "ipython",       # For display() and HTML()
-    "ipywidgets>=7.0.0", # Crucial for the widgets interface
+    "anywidget>=0.9",
+    "ipywidgets>=8",
 ]
 
-# Optional: Specify where the package source code is
 [tool.setuptools.packages.find]
-where = ["."] # look in the current directory for the package folder
-include = ["lab_mic*"] # Include the package directory
+include = ["lab_mic*"]
+
+[tool.setuptools.package-data]
+lab_mic = ["recorder.js", "recorder.css"]

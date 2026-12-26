@@ -1,0 +1,41 @@
+.lab-mic-panel {
+  box-sizing: border-box;
+  color: var(--jp-ui-font-color1, inherit);
+  background-color: var(--jp-layout-color1, transparent);
+  border: 1px solid var(--jp-border-color2, #a3acb9);
+  border-radius: 10px;
+  padding: 12px;
+  margin: 4px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px 14px;
+  flex-wrap: wrap;
+  max-width: 540px;
+  font: 14px/1.45 var(--jp-ui-font-family, system-ui, sans-serif);
+}
+.lab-mic-panel button {
+  box-sizing: border-box;
+  max-width: 100%;
+  white-space: normal;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  border: 0;
+  background-color: #135995;
+  border-radius: 7px;
+  min-height: 44px;
+  padding: 8px 12px;
+  color: #fff;
+}
+.lab-mic-panel button:hover { background-color: #094275; }
+.lab-mic-panel button:focus-visible { outline: 3px solid currentColor; outline-offset: -5px; }
+.lab-mic-panel[data-state="recording"] button { background-color: #a02626; }
+.lab-mic-panel button[aria-disabled="true"] { background-color: #4a5b69; cursor: progress; }
+.lab-mic-panel p[role="status"] {
+  flex: 1 1 210px;
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.lab-mic-panel audio { width: 100%; }
+.lab-mic-panel audio[hidden] { display: none; }
