@@ -5,6 +5,8 @@
 Capture a short recording in a notebook and receive a mono NumPy `int16`
 array in Python. Set the target rate on `LabMic`. The default is 16 kHz.
 
+[Package configuration](pyproject.toml) · [Library](lab_mic) · [Recording tests](test_recorder.py)
+
 ## Install and check without recording
 
 Install the FFmpeg command-line tool on the **kernel machine**. For example,
